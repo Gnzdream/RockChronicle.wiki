@@ -276,3 +276,8 @@ Character Initialization JSON Data Format Description
 	<br/>double
 	<br/>无敌状态产生时的持续时间，单位：秒
 	
+---
+
+#### 其它模块参数
+
+*	[场特征相关模块参数](./modules/Field.md)
