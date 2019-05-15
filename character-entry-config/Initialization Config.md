@@ -107,63 +107,6 @@ Character Initialization JSON Data Format Description
 	因此可以在 motion.state 中定义每个状态的碰撞盒子，
 	并使用 box.rect.def 等于 motion.state 中的任意一个状态的名称（motion.state[?].name）。
 	
-*	box.velocity
-	<br/>object
-	<br/>角色的初始速度数据。
-
-*	box.velocity.x
-	<br/>double
-	<br/>角色的初始速度横坐标分量。默认为 0
-
-*	box.velocity.y
-	<br/>double
-	<br/>角色的初始速度纵坐标分量。默认为 0
-
-*	motion
-	<br/>object
-	<br/>行动模块
-
-*	motion.orientation
-	<br/>boolean
-	<br/>水平方向的朝向。右为 true，左为 false
-
-*	motion.state
-	<br/>array{object}
-	<br/>角色的各个形态组成的列表
-	
-*	motion.state[?].name
-	<br/>string{object}
-	<br/>角色状态名称
-
-*	motion.state[?].rect
-	<br/>object | undefined
-	<br/>某个形态的碰撞盒子相对于其锚点的位置及大小。
-	<br/>如果存在一个实体有多个碰撞盒子，则该值为 undefined，另外 motion.state.[?].rects 则存在。
-
-*	motion.state[?].rect.x
-	<br/>double
-	<br/>某个形态下，角色的碰撞盒子左下角点相对于锚点的横坐标。
-
-*	motion.state[?].rect.y
-	<br/>double
-	<br/>某个形态下，角色的碰撞盒子左下角点相对于锚点的纵坐标。
-
-*	motion.state[?].rect.width
-	<br/>double
-	<br/>某个形态下，角色的碰撞盒子的宽度。
-
-*	motion.state[?].rect.height
-	<br/>double
-	<br/>某个形态下，角色的碰撞盒子的高度。
-
-*	motion.state[?].rects
-	<br/>array{object} | undefined
-	<br/>某个形态的碰撞盒子相对于其锚点的位置及大小组成的列表。
-	<br/>这里认为该状态下的碰撞盒子存在多个，每个碰撞盒子的定义在 motion.state[?].rects[index] 中。
-	另外，如果该项存在，则 motion.state[?].rect 一定为 undefined
-	<br/>相反，motion.state[?].rects 为 undefined 说明 
-	otion.state[?].rect 存在，碰撞盒子只有一个。
-	
 *	jump
 	<br/>object
 	<br/>跳跃模块
@@ -280,4 +223,8 @@ Character Initialization JSON Data Format Description
 
 #### 其它模块参数
 
-*	[场特征相关模块参数](./modules/Field.md)
+*	[行动相关模块参数](/Gnzdream/RockChronicle/wiki/md_Motion)
+
+*	[场特征相关模块参数](/Gnzdream/RockChronicle/wiki/md_Field)
+
+*	[角色销毁相关模块参数](/Gnzdream/RockChronicle/wiki/md_Destroy)
